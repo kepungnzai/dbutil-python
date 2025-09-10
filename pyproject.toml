@@ -1,0 +1,12 @@
+[project]
+name = "dbutil"
+version = "0.1.0"
+description = "A database utility tool."
+authors = [{ name = "Gemini", email = "gemini@google.com" }]
+dependencies = [
+    "psycopg2-binary",
+    "pyodbc",
+]
+
+[project.scripts]
+dbutil = "dbutil.dbutil:main"
